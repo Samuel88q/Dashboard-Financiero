@@ -1,0 +1,93 @@
+/* assets/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+body {
+    background-color: #0b0e14; /* Fondo muy oscuro, casi negro pero con tinte azul */
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.1) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.1) 0px, transparent 50%);
+    color: #e2e8f0;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Efecto Glassmorphism para las Tarjetas */
+.glass-card {
+    background: rgba(30, 41, 59, 0.4); /* Gris azulado semi-transparente */
+    backdrop-filter: blur(12px); /* El efecto borroso detrás */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08); /* Borde sutil */
+    border-radius: 24px; /* Bordes muy redondeados */
+    padding: 24px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+    transform: translateY(-2px); /* Levantar un poco al pasar el mouse */
+}
+
+/* Títulos con Gradiente */
+.gradient-text {
+    background: linear-gradient(to right, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Panel de Filtros */
+.filter-panel {
+    background: rgba(15, 23, 42, 0.6);
+    border-right: 1px solid rgba(255,255,255,0.05);
+    height: 100%;
+    padding: 30px;
+}
+
+/* Inputs y Dropdowns personalizados */
+.Select-control {
+    background-color: rgba(0,0,0,0.3) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    color: white !important;
+    border-radius: 12px !important;
+}
+.Select-menu-outer {
+    background-color: #1e293b !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+}
+.Select-value-label {
+    color: #e2e8f0 !important;
+}
+
+/* KPIs */
+.kpi-title {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+.kpi-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.3); /* Resplandor sutil */
+}
+
+/* Scrollbar moderna */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0b0e14; 
+}
+::-webkit-scrollbar-thumb {
+    background: #334155; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #475569; 
+}
